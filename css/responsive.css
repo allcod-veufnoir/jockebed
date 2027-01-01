@@ -1,0 +1,206 @@
+@media (max-width: 900px) {
+  .topbar { height:58px; grid-template-columns:46px 1fr 92px; padding:0 12px; }
+  .edition { font-size:8px; }
+  .intro-copy { width:78%; }
+  .intro-portrait { right:-10vw; width:58vw; opacity:.8; }
+  h2 { font-size:clamp(52px,10vw,86px); }
+  .front-copy h2 { max-width:64vw; }
+  .heart-copy { max-width:66%; }
+  .final-copy h2 { max-width:82vw; }
+}
+
+@media (max-width: 600px) {
+  .experience {
+    background:
+      radial-gradient(circle at 82% 62%, rgba(154,45,53,.11), transparent 14rem),
+      var(--ink);
+  }
+  .topbar { height:52px; grid-template-columns:38px 1fr 74px; padding:0 7px; }
+  .edition { font-size:7px; letter-spacing:.1em; }
+  .progress { gap:5px; }
+  .progress-mark { width:4px; height:4px; }
+  .progress-mark.active { width:18px; }
+  .scene-kicker, .intro-kicker { font-size:10px; margin-bottom:13px; }
+  h2 { font-size:clamp(43px,13.8vw,66px); line-height:.88; }
+  .line-reveal { max-width:88vw; margin-top:23px; }
+  .line-reveal p { font-size:15.5px; line-height:1.43; max-width:86vw; margin-bottom:8px; }
+  .next-trigger { right:7vw; bottom:18px; width:145px; height:46px; font-size:12px; }
+
+  .scene-intro { background:radial-gradient(ellipse at 82% 55%,#2b2521 0,#141210 38%,#090909 72%); }
+  .intro-portrait { right:-22vw; top:15%; width:83vw; height:58%; opacity:.48; }
+  .intro-copy { width:100%; justify-content:center; padding:0 7vw; }
+  .intro-copy h1 { font-size:21.5vw; line-height:.76; }
+  .intro-copy h1 strong { padding-left:25vw; }
+  .intro-taunt { margin:28px 0 20px 24vw; font-size:13px; }
+  .hold-button { width:178px; margin-left:24vw; height:48px; font-size:11px; }
+
+  .dossier-copy { left:7vw; right:6vw; top:13%; }
+  .scene-dossier .bubble-a { right:-8px !important; top:auto !important; bottom:17%; }
+  .scene-dossier .bubble-b { right:28%; bottom:4%; width:96px;height:96px; }
+
+  .front-copy { left:7vw; right:6vw; top:11%; }
+  .front-copy h2 { max-width:88vw; }
+  .front-silhouette { right:-33vw; bottom:-10vh; width:88vw; height:48vh; opacity:.72; }
+  .scene-front .bubble-a { right:7%; top:48%; width:92px;height:92px; }
+  .scene-front .bubble-b { right:24%; bottom:4%; }
+
+  .beauty-copy { left:7vw; right:6vw; top:12%; }
+  .beauty-copy h2 { max-width:88vw; }
+  .beauty-word { right:-12vw; bottom:-2vh; font-size:48vw; }
+  .beauty-reveal { right:6vw; bottom:4%; width:198px; height:62px; }
+  .reveal-image { width:46px;height:46px; }
+  .scene-beauty .bubble-a { right:-10px; top:42%; width:88px;height:88px; }
+
+  .confidential-copy { left:7vw; right:6vw; top:12%; }
+  .confidential-stamp { right:7vw; top:8%; font-size:10px; }
+  .whisper-trigger { right:6vw; bottom:4%; width:112px;height:112px;font-size:12px; }
+  .scene-confidential .bubble-a { left:-24px; bottom:8%; width:105px;height:105px; }
+
+  .heart-copy { left:7vw; right:6vw; top:10%; max-width:none; }
+  .heart-orbit { right:-28vw; top:32%; width:88vw;height:88vw; max-width:none; max-height:none; opacity:.55; }
+  .scene-heart .bubble-a { right:3%; bottom:5%; }
+
+  .final-copy { left:7vw; right:6vw; top:10%; }
+  .final-copy h2 { max-width:88vw; }
+  .final-wishes { margin-top:20px; grid-template-columns:1fr 1fr; gap:7px 14px; }
+  .final-wishes span { font-size:12.5px; line-height:1.15; }
+  .final-seal { z-index:10; right:5vw; bottom:4%; width:112px;height:112px;font-size:11px; }
+  .final-signature { left:7vw; right:auto; bottom:16%; top:auto; max-width:86vw; text-align:left; font-size:20px; }
+  .bubble { width:82px;height:82px;font-size:9px; }
+
+  .dossier-copy,
+  .front-copy,
+  .beauty-copy,
+  .confidential-copy,
+  .heart-copy,
+  .final-copy {
+    left: 7vw;
+    right: 7vw;
+    top: 10%;
+  }
+  .dossier-copy h2,
+  .front-copy h2,
+  .beauty-copy h2,
+  .confidential-copy h2,
+  .heart-copy h2,
+  .final-copy h2 {
+    font-size: clamp(38px, 11vw, 54px);
+    line-height: .94;
+  }
+  .line-reveal {
+    margin-top: 24px;
+  }
+  .line-reveal p {
+    font-size: 16px;
+    line-height: 1.48;
+  }
+  .scene-finale .final-copy {
+    width: 86vw;
+    margin: 9vh 7vw 12vh;
+  }
+  .scene-finale .line-reveal p {
+    margin-bottom: 15px;
+  }
+  .next-trigger {
+    width: 136px;
+    height: 44px;
+  }
+
+  html,
+  body {
+    height: 100%;
+    overflow: hidden;
+    overscroll-behavior: none;
+  }
+  .experience,
+  .scene-stage {
+    height: 100vh;
+    height: 100dvh;
+    min-height: 100vh;
+    min-height: 100dvh;
+  }
+  .scene {
+    height: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-y: contain;
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  .scene:not(.scene-intro) .dossier-copy,
+  .scene:not(.scene-intro) .front-copy,
+  .scene:not(.scene-intro) .beauty-copy,
+  .scene:not(.scene-intro) .confidential-copy,
+  .scene:not(.scene-intro) .heart-copy,
+  .scene:not(.scene-intro) .final-copy {
+    position: relative;
+    inset: auto;
+    width: auto;
+    max-width: none;
+    margin: max(12vh, 76px) 7vw 96px;
+    padding: 0;
+    transform: none !important;
+  }
+  .scene-finale .final-copy {
+    width: auto;
+    margin: max(12vh, 76px) 7vw 60px;
+  }
+  .scene:not(.scene-intro) .next-trigger {
+    position: sticky;
+    z-index: 30;
+    right: auto;
+    bottom: 0;
+    display: flex;
+    margin: 16px 7vw calc(14px + env(safe-area-inset-bottom)) auto;
+    background: rgba(13,12,11,.92);
+    padding: 0 8px;
+  }
+  .scene-beauty .next-trigger {
+    background: rgba(238,232,223,.95);
+  }
+  .scene-finale .final-copy .line-reveal {
+    margin-bottom: 3vh;
+  }
+  .scene-finale {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(223,138,160,.55) transparent;
+  }
+  .scene-finale::-webkit-scrollbar { display: block; width: 3px; }
+  .scene-finale::-webkit-scrollbar-thumb { background: rgba(223,138,160,.55); }
+  .floating-heart {
+    width: max(16px, var(--size));
+    height: max(16px, var(--size));
+  }
+  .intro-copy h1 { font-size: clamp(76px, 21.5vw, 110px); }
+  .intro-taunt, .hold-button { margin-left: 23vw; }
+}
+
+@media (min-width: 601px) and (max-width: 900px) {
+  .scene:not(.scene-intro) .dossier-copy,
+  .scene:not(.scene-intro) .front-copy,
+  .scene:not(.scene-intro) .beauty-copy,
+  .scene:not(.scene-intro) .confidential-copy,
+  .scene:not(.scene-intro) .heart-copy,
+  .scene:not(.scene-intro) .final-copy {
+    left: 7vw;
+    right: 7vw;
+    top: 11%;
+    max-width: 84vw;
+  }
+  .scene:not(.scene-intro) .line-reveal,
+  .scene:not(.scene-intro) .line-reveal p {
+    max-width: 78vw;
+  }
+}
+
+@media (max-height: 650px) and (orientation: landscape) {
+  .topbar { height:44px; }
+  .scene-kicker, .intro-kicker { margin-bottom:8px; }
+  h2 { font-size:clamp(42px,7vw,76px); }
+  .line-reveal { margin-top:15px; }
+  .line-reveal p { font-size:14px; }
+  .dossier-copy,.front-copy,.beauty-copy,.confidential-copy,.heart-copy,.final-copy { top:10%; }
+  .next-trigger { bottom:14px; }
+  .intro-taunt { margin-top:14px;margin-bottom:10px; }
+  .final-wishes { margin-top:12px; }
+}
